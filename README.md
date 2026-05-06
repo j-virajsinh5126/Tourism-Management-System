@@ -1,37 +1,63 @@
-# Tours-and-travels-in-php
-Online Tours &amp; Travels management system: This is an online project developed using PHP and MySQL.  The purpose of this project is to provide the complete information about the vehicles available for a tour.  There are 2 different types of users. First the customer visits the site and enters the place from where to where he wishes to travel.  He also provides the date as when he would like to travel.  Then he sends these details to the travel and tourism agency. The employee of travel and tourism agency receives the mail and check which vehicle is available for that day and reverts back to the customer along with the quotation.  If the customer agrees for any one of the quotation, he can reply back along with agreed quotation.
-Online Tours & Travels management system: This is an online project developed using PHP and MySQL.
+# ✈️ Tourism Management System
 
-The purpose of this project is to provide the complete information about the vehicles available for a tour.
+A dynamic web-based **Tours and Travels Management System** developed using **PHP, MySQL, HTML5, CSS3, JavaScript, Bootstrap, and PDO**. The system allows users to browse and book tour packages online, send enquiries, and manage their accounts, while admins can manage packages, bookings, users, and website content through an admin dashboard.
 
-There are 2 different types of users. First the customer visits the site and enters the place from where to where he wishes to travel.
+---
 
-He also provides the date as when he would like to travel.
+# 📌 Features
 
-Then he sends these details to the travel and tourism agency. The employee of travel and tourism agency receives the mail and check which vehicle is available for that day and reverts back to the customer along with the quotation.
+## 👤 User Module
+- User Registration & Login
+- Browse Tour Packages
+- View Package Details
+- Online Package Booking
+- Enquiry System
+- Change Password
+- Forgot Password Recovery
+- Booking History
+- Responsive User Interface
 
-If the customer agrees for any one of the quotation, he can reply back along with agreed quotation.
+---
 
-Objective Of the Project
-Faster processing time and more accurate data for travel requests and reimbursements
-Ability for travelers to track authorization and reimbursement request status through the system rather than via phone calls or campus mail
-Major technological upgrades to the current travel system
-Use of IU’s standardized, virtual J2EE environments
-Many new features and enhancements
-Software Requirements
-WAMP Server
-XAMPP Server
-Installation/Configuration Steps
-Download zip files and Unzip files.
-Copy and Paste the unzip files inside “c:/wamp/www/” or “c:/xampp/htdocs/”.
-Database Configuration:
-Create a new database named “db name”.
-Import database travel.sql file through phpmyadmin dashboard
-Run/Execute PHP Projects
-Open Your Web Browser
-Put/type inside the web browser : “localhost/project folder”
-Admin Login
-Open Your Web Browser
-Put/type inside the web browser : “localhost/project folder/Admin”
-Admin User : admin
-Admin Password : admin
+## 🛠️ Admin Module
+- Secure Admin Login
+- Dashboard Management
+- Add / Edit / Delete Tour Packages
+- Manage User Bookings
+- Confirm or Cancel Bookings
+- Manage Customer Enquiries
+- Manage Website Pages
+- Dynamic Content Management
+
+---
+
+# 💻 Technologies Used
+
+- **Frontend:** HTML5, CSS3, JavaScript, Bootstrap
+- **Backend:** PHP
+- **Database:** MySQL
+- **Database Connectivity:** PDO
+- **Animations:** WOW.js
+
+---
+
+# 🔐 Security Features
+
+- PDO Prepared Statements
+- Session-based Authentication
+- Form Validation
+- Secure Login System
+
+---
+
+# 📂 Project Structure
+
+```bash
+/admin
+/css
+/js
+/images
+/includes
+/database
+index.php
+README.md
